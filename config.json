@@ -1,35 +1,25 @@
 {
-  "spider": "https://cdn.jsdelivr.net/gh/fantingxingxing/Spider@main/CustomSpider.jar",
-  "wallpaper": "https://picsum.photos/1280/720",
-  "logo": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/vip.png",
   "sites": [
     {
       "key": "豆瓣",
-      "name": "豆瓣推荐",
+      "name": "豆瓣",
       "type": 3,
       "api": "csp_Douban",
-      "searchable": 0,
-      "changeable": 0
+      "searchable": 0
     },
     {
-      "key": "玩偶",
-      "name": "玩偶哥哥",
+      "key": "Kuaikan",
+      "name": "快看影视",
       "type": 3,
-      "api": "csp_WoGG",
-      "searchable": 1,
-      "changeable": 0,
-      "ext": {
-        "Cloud-drive": "http://127.0.0.1:9978/file/tvbox/token.txt",
-        "findToken": "http://127.0.0.1:9978/file/tvbox/token.txt"
-      }
+      "api": "csp_Kuaikan",
+      "searchable": 1
     },
     {
-      "key": "腾讯",
-      "name": "腾讯视频",
+      "key": "Jianpian",
+      "name": "荐片",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/xiaomi/qingtingyingshi.js",
-      "searchable": 1,
-      "changeable": 1
+      "api": "csp_Jianpian",
+      "searchable": 1
     }
   ],
   "lives": [
@@ -37,17 +27,15 @@
       "name": "直播",
       "type": 0,
       "url": "https://live.hacks.tools/tv/iptv4.m3u",
-      "playerType": 1,
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
+      "playerType": 1
     }
   ],
   "parses": [
     {
-      "name": "Json轮询",
+      "name": "轮询",
       "type": 2,
       "url": "Sequence"
     }
   ],
-  "flags": ["youku", "qq", "iqiyi", "xigua"],
-  "rules": {}
+  "flags": ["youku", "qq", "iqiyi"]
 }
